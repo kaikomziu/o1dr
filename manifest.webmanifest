@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "O1DR - Original 1 Day Routine",
+  "short_name": "O1DR",
+  "description": "時刻に写真と文章を添えて、1日のルーティン動画を作るアプリ",
+  "lang": "ja",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f9",
+  "theme_color": "#14213d",
+  "categories": ["lifestyle", "photo"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "新しい1日をつくる", "short_name": "つくる", "url": "./#/new", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

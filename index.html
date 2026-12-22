@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>O1DR - Original 1 Day Routine</title>
+<meta name="description" content="時刻に合わせて写真と文章をならべるだけで、1日のルーティン動画が作れて公開できるサイト。無料・登録なし。">
+<meta name="theme-color" content="#14213d">
+<meta property="og:title" content="O1DR - Original 1 Day Routine">
+<meta property="og:description" content="きょう1日を、1本の動画に。時刻に写真と文章を添えるだけのルーティン動画メーカー。">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<meta name="apple-mobile-web-app-title" content="O1DR">
+<meta property="og:url" content="https://kaikomziu.github.io/o1dr/">
+<meta property="og:image" content="https://kaikomziu.github.io/o1dr/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" crossorigin="anonymous" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700&family=Zen+Kaku+Gothic+New:wght@500;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#/" aria-label="O1DR トップへ"><img src="icon.svg" alt="" width="34" height="34"><b>O1DR</b><span>Original 1 Day Routine</span></a>
+  <button class="btn" id="new" type="button">新しい1日</button>
+</header>
+<div id="app"><noscript>このサイトを使うには JavaScript を有効にしてください。</noscript></div>
+<footer>
+  <p>つくった人：かるわか　／　AI（Claude Code）で作成　／　<span id="ver"></span></p>
+  <p>作りかけの写真と文章は、このブラウザの中だけに保存されます。書体は Zen Kaku Gothic New と Gabarito（SIL OFL）、動画の書き出しに mp4-muxer（MIT）を使っています。</p>
+</footer>
+<div id="toast" role="status"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
